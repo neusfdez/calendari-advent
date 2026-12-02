@@ -30,8 +30,8 @@ window.DAYS = [
   /* 16 */ { titulo: "Quin personatge de Nadal ets?", html: '<div data-personatge></div>' },
   /* 17 */ { titulo: "Postal de Nadal", html: "<p>Teniu un repte: fer una postal de nadal amb Strava.</p><p>@mary ho sento però t’hauràs de instalar la app de corredors... 😅</p><p>Per fer-ho sortiu a còrrer / caminar fent una forma d’algo relacionat amb el nadal 🎅⭐🎁</p><p>Us deixo alguns exemples de rutes meves del strava pq us serveixi de inspiració 👇</p><div style='display:flex;gap:8px;align-items:flex-start;margin-top:10px'><img src='contingut/strava1.jpeg' alt='Ruta de Strava 1' style='width:calc(50% - 4px);height:auto'><img src='contingut/strava2.jpg' alt='Ruta de Strava 2' style='width:calc(50% - 4px);height:auto'></div>" },
   /* 18 */ { titulo: "Una carta per a tu", html: "<div data-sobre data-img='contingut/shanghai.jpeg' data-alt='Xina'></div>" },
-  /* 19 */ { titulo: "Repte del dia", html: "Escriu tres objectius pel 2027" },
-  /* 20 */ { titulo: "Matí navideño", html: 'Quedem a les 10h, estigueu preparats!' }, // xurros
+  /* 19 */ { titulo: "Matí navideño", html: 'Quedem a les 11h30, estigueu preparats!' }, // xurros
+  /* 20 */ { titulo: "Repte del dia", html: "Escriu tres objectius pel 2027" },
   /* 21 */ { titulo: "4 dies per Nadal", html: '<img src="contingut/foto-tres.jpeg" alt="Foto">' },
   /* 22 */ { titulo: "Bola de vidre", html: '<div data-bola></div>' },
   /* 23 */ { titulo: "Repte del dia", html: "<p>Avui toca fer <b>3 fotos</b> i enviar-les al grup abans de mitjanit:</p><ol style='text-align:left'><li>El teu esmorzar</li><li>Una decoració de Nadal que vegis pel carrer ⭐</li><li>L'arbre de Nadal de casa teva 🎄</li></ol>" },
